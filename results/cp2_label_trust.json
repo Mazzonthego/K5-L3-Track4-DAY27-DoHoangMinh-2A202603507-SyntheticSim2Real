@@ -1,0 +1,16 @@
+{
+  "filter_report": {
+    "total": 640,
+    "kept": 434,
+    "retention_rate": 0.678125,
+    "dropped_missing": 68,
+    "dropped_low_iou": 68,
+    "dropped_ghost": 70
+  },
+  "human_audit_quality": {
+    "kept_in_audit": 42,
+    "clean_precision_kept": 1.0,
+    "dirty_rejection_recall": 1.0,
+    "residual_noise_rate": 0.0
+  }
+}

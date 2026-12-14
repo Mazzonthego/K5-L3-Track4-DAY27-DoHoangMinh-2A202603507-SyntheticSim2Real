@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "check": "python",
+      "ok": true,
+      "hint": ""
+    },
+    {
+      "check": "numpy==2.4.6",
+      "ok": true,
+      "hint": ""
+    },
+    {
+      "check": "matplotlib==3.11.2",
+      "ok": true,
+      "hint": ""
+    },
+    {
+      "check": "pytest==8.4.2",
+      "ok": true,
+      "hint": ""
+    },
+    {
+      "check": "MSHV.txt",
+      "ok": true,
+      "hint": ""
+    },
+    {
+      "check": "data/my_data hash",
+      "ok": true,
+      "hint": ""
+    },
+    {
+      "check": "data/my_data khớp MSHV",
+      "ok": true,
+      "hint": ""
+    },
+    {
+      "check": "ghi results/",
+      "ok": true,
+      "hint": ""
+    }
+  ]
+}

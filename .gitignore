@@ -7,3 +7,5 @@ __pycache__/
 *.pyc
 data/my_data/
 results/score_public.json
+step.md
+.codegraph/
